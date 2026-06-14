@@ -1,0 +1,6 @@
+{
+  "name": "NeuroNest AI",
+  "description": "An AI-powered adaptive learning ecosystem designed for neurodiverse learners with custom cognitive modes, focus optimization, and gamified progress systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
